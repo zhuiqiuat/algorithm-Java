@@ -21,9 +21,9 @@
 
 ```
 algorithm-Java/
-├── LeetCode/    # 力扣题解（src/P<题号>.java）
-├── Luogu/       # 洛谷题解（src/P<题号>.java）
-└── Temple/      # 模板（src/<分类>/<名称>.java，目录名沿用现状）
+├── LeetCode/    # 力扣题解（P<题号>.java）
+├── Luogu/       # 洛谷题解（P<题号>.java）
+└── Temple/      # 模板（<分类>/<名称>.java）
 ```
 
 ## 命名约定
@@ -31,14 +31,14 @@ algorithm-Java/
 - 题解统一按题号命名，例如 `P862.java`、`P3379.java`
 - 力扣题解为**无 `main` 的解法类**（类名即 `P<题号>`，方法签名与在线判题一致，可直接粘贴提交）
 - 洛谷题解为**含 `main` 的完整程序**，从标准输入读数据
-- 模板按分类存放，例如 `Temple/src/Graph/LCA.java`
+- 模板按分类存放，例如 `Temple/Graph/LCA.java`
 - 只提交源码 `.java`，编译产物（`out/`）、IDE 配置（`.idea/`、`*.iml`）与 `.DS_Store` 由 `.gitignore` 排除
 
 ## 编译运行
 
 ```bash
 # 洛谷类（带 main 的完整程序）
-javac Luogu/src/P1564.java -d out && java -cp out P1564 < 输入.txt
+javac Luogu/P1564.java -d out && java -cp out P1564 < 输入.txt
 
 # 力扣类为解法片段，本地核验时另配 harness 对拍，产物不入库
 ```
